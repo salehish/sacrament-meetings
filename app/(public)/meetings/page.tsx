@@ -7,6 +7,12 @@ import {
   getMeetings,
   getMeetingsTotalPages,
 } from "@/lib/meetings-db";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "All Meetings",
+  description: "Browse current and past meeting programs.",
+};
 
 interface MeetingsPageProps {
   searchParams: Promise<{
